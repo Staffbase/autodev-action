@@ -1,3 +1,9 @@
 overrides:
   # GHSA-3jxr-9vmj-r5cp / CVE-2026-13149: DoS via exponential-time expansion
   brace-expansion: '>=5.0.7'
+  # GHSA-w3gc-668g-rf8f, GHSA-m6qr-m48x-3xhh, GHSA-ghv9-86vm-4v8m: patched 7.x releases.
+  'cross-spawn@^7': ^7.1.1
+  # GHSA-7cfw-w2rf-f3jc and GHSA-474x-hrwr-fgx4: fixed in 5.12.1.
+  'fast-xml-parser@^5': ^5.12.1
+  # Dev tooling uses minimatch 11; do not override runtime minimatch 10 consumers.
+  'minimatch@^11': ^11.0.10
