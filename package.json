@@ -33,7 +33,7 @@
     "@actions/github": "^9.1.1",
     "@babel/parser": "^8.1.3",
     "@eslint/js": "^10.0.1",
-    "@octokit/openapi-types": "^29.0.1",
+    "@octokit/openapi-types": "^30.0.0",
     "@types/node": "^26.6.5",
     "@vercel/ncc": "^0.45.0",
     "eslint": "^10.17.0",
