@@ -41,7 +41,7 @@ jobs:
 
   dependabot:
     needs: [build, test]
-    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@e34b2accb1b680216761fee50c88cf606c9da66a # v20.3.0
+    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@ce2265959db16544b074bd89b18cd7ec9110da8b # v21.0.0
     with:
       force: true
     secrets:
